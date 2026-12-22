@@ -12,7 +12,10 @@
         { "key": "DATABASE_URL", "value": "postgresql://hopledger:${DB_PASSWORD}@hopledger-backend-db:5432/hopledger?schema=public" },
         { "key": "PORT", "value": "3000" },
         { "key": "API_KEY", "value": "${API_KEY}" },
-        { "key": "SHOW_LOCATIONS", "value": "${SHOW_LOCATIONS:-true}" }
+        { "key": "SHOW_LOCATIONS", "value": "${SHOW_LOCATIONS:-true}" },
+        { "key": "WEBDAV_URL", "value": "${WEBDAV_URL}" },
+        { "key": "WEBDAV_USER", "value": "${WEBDAV_USER}" },
+        { "key": "WEBDAV_PASS", "value": "${WEBDAV_PASS}" }
       ]
     },
     {
