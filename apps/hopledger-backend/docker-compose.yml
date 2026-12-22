@@ -10,6 +10,9 @@ services:
       - PORT=3000
       - API_KEY=${API_KEY}
       - SHOW_LOCATIONS=${SHOW_LOCATIONS:-true}
+      - WEBDAV_URL=${WEBDAV_URL}
+      - WEBDAV_USER=${WEBDAV_USER}
+      - WEBDAV_PASS=${WEBDAV_PASS}
     depends_on:
       hopledger-backend-db:
         condition: service_healthy
