@@ -41,7 +41,7 @@ services:
       runtipi.managed: true
 
   hopledger-backend-db:
-    image: postgres:16-alpine
+    image: postgres:19-alpine
     container_name: hopledger-backend-db
     restart: unless-stopped
     environment:
